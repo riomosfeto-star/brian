@@ -2,3 +2,6 @@ Buah
 1.apple
 2.jeruk
 3.semangka
+4.anggur
+5.pir
+6.nanas
