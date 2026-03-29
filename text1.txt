@@ -1,0 +1,4 @@
+Buah
+1.apple
+2.jeruk
+3.semangka
